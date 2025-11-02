@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Digital Tourism | Itinerary Planner</title>
+  <link rel="stylesheet" href="itinerary-planner.css" />
+  <link rel="stylesheet" href="header.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="footer.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <script src="https://kit.fontawesome.com/a2e0e6a6b4.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Smart<span>Tourism</span></h1>
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="vr-section.html">VR Tours</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="itinerary-planner.html">Plan Trip</a></li>
+          </ul>
+
+          <div class="user-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn">Sign Up</button>
+          </div>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+   
+  <!-- Header -->
+  <!-- <header class="header">
+    <div class="container">
+      <h1>🗺️ Smart <span>Itinerary Planner</span></h1>
+      <p>Plan your trip with smart suggestions and day-by-day scheduling</p>
+    </div>
+  </header> -->
+
+  <!-- Planner Form -->
+  <section class="planner-section">
+    <div class="container">
+      <div class="planner-form">
+        <div class="form-group">
+          <label for="destination">Destination</label>
+          <input type="text" id="destination" placeholder="Enter your destination" />
+        </div>
+
+        <div class="form-group">
+          <label for="start-date">Start Date</label>
+          <input type="date" id="start-date" />
+        </div>
+
+        <div class="form-group">
+          <label for="end-date">End Date</label>
+          <input type="date" id="end-date" />
+        </div>
+
+        <div class="form-group">
+          <label for="travel-style">Travel Style</label>
+          <select id="travel-style">
+            <option>Relaxed</option>
+            <option>Adventure</option>
+            <option>Luxury</option>
+            <option>Cultural</option>
+            <option>Budget-Friendly</option>
+          </select>
+        </div>
+
+        <button class="btn-generate">Generate Itinerary</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Itinerary Results -->
+  <section class="itinerary-results">
+    <div class="container">
+      <h2>Your Personalized Itinerary</h2>
+      <div class="itinerary-days">
+        <!-- Example Day Card -->
+        <div class="day-card">
+          <h3><i class="fas fa-sun"></i> Day 1</h3>
+          <ul>
+            <li><strong>Morning:</strong> Explore the local market and enjoy breakfast</li>
+            <li><strong>Afternoon:</strong> Visit historical museum or landmarks</li>
+            <li><strong>Evening:</strong> Dinner at a popular restaurant</li>
+          </ul>
+        </div>
+
+        <div class="day-card">
+          <h3><i class="fas fa-sun"></i> Day 2</h3>
+          <ul>
+            <li><strong>Morning:</strong> Beach walk or nature hike</li>
+            <li><strong>Afternoon:</strong> Relax at resort or spa</li>
+            <li><strong>Evening:</strong> Sunset viewpoint & cultural show</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AI Suggestion Section -->
+  <section class="ai-suggestion">
+    <div class="container">
+      <h2><i class="fas fa-robot"></i> Smart AI Recommendations</h2>
+      <p>Based on your destination and preferences, our AI will soon generate personalized recommendations for restaurants, attractions, and local experiences!</p>
+      <button class="btn-ai">Enable AI Assistance</button>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2025 Smart Digital Tourism | Designed with ❤️ for Travelers</p>
+  </footer>
+
+  <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Logo & Description -->
+          <div class="footer-logo">
+            <h2>Smart<span>Tourism</span></h2>
+            <p>
+              Discover the world with AI-powered travel planning and virtual
+              experiences.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="vr-tours.html">VR Tours</a></li>
+              <li><a href="accommodation.html">Accommodation</a></li>
+              <li><a href="itinerary.html">Plan Trip</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="footer-links">
+            <h3>About</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <h3>Subscribe to Newsletter</h3>
+            <p>Get the latest travel tips and destination updates.</p>
+            <form>
+              <input type="email" placeholder="Your email" />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Smart Tourism. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>
+

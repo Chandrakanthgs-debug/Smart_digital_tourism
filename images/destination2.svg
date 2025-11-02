@@ -1,0 +1,66 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2980b9" />
+      <stop offset="100%" stop-color="#6dd5fa" />
+    </linearGradient>
+    <linearGradient id="waterGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3498db" />
+      <stop offset="100%" stop-color="#2980b9" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="100%" height="100%" fill="url(#skyGradient)" />
+  
+  <!-- Sun -->
+  <circle cx="500" cy="80" r="40" fill="#ffeb3b" />
+  <circle cx="500" cy="80" r="50" fill="#ffeb3b" opacity="0.3" />
+  
+  <!-- Ocean -->
+  <rect x="0" y="250" width="600" height="150" fill="url(#waterGradient)" />
+  
+  <!-- Beach -->
+  <path d="M0,250 C100,230 200,260 300,240 C400,220 500,250 600,230 L600,280 L0,280 Z" fill="#f9d3a7" />
+  
+  <!-- Palm trees -->
+  <g transform="translate(100, 220) scale(0.5)">
+    <rect x="-20" y="0" width="40" height="200" fill="#8B4513" />
+    <path d="M0,0 C-80,-40 -160,-20 -200,20 C-160,-10 -140,30 -100,60 C-140,40 -200,60 -220,100 C-180,80 -140,90 -100,120 C-120,100 -140,140 -120,180 C-100,140 -80,120 -60,140 C-80,100 -40,80 0,100 C40,80 80,100 60,140 C80,120 100,140 120,180 C140,140 120,100 100,120 C140,90 180,80 220,100 C200,60 140,40 100,60 C140,30 160,-10 200,20 C160,-20 80,-40 0,0" fill="#2ecc71" />
+  </g>
+  
+  <g transform="translate(500, 200) scale(0.6)">
+    <rect x="-20" y="0" width="40" height="200" fill="#8B4513" />
+    <path d="M0,0 C-80,-40 -160,-20 -200,20 C-160,-10 -140,30 -100,60 C-140,40 -200,60 -220,100 C-180,80 -140,90 -100,120 C-120,100 -140,140 -120,180 C-100,140 -80,120 -60,140 C-80,100 -40,80 0,100 C40,80 80,100 60,140 C80,120 100,140 120,180 C140,140 120,100 100,120 C140,90 180,80 220,100 C200,60 140,40 100,60 C140,30 160,-10 200,20 C160,-20 80,-40 0,0" fill="#2ecc71" />
+  </g>
+  
+  <!-- Balinese temple -->
+  <g transform="translate(300, 180)">
+    <!-- Base -->
+    <rect x="-60" y="0" width="120" height="20" fill="#a67c52" />
+    
+    <!-- Steps -->
+    <rect x="-50" y="-10" width="100" height="10" fill="#a67c52" />
+    
+    <!-- Main structure -->
+    <rect x="-40" y="-50" width="80" height="40" fill="#c19a6b" />
+    
+    <!-- Roof -->
+    <polygon points="-45,-50 45,-50 30,-80 -30,-80" fill="#8B4513" />
+    <polygon points="-35,-80 35,-80 20,-100 -20,-100" fill="#8B4513" />
+    <polygon points="-25,-100 25,-100 0,-120 -0,-120" fill="#8B4513" />
+    
+    <!-- Decorative elements -->
+    <rect x="-35" y="-40" width="10" height="30" fill="#8B4513" />
+    <rect x="-15" y="-40" width="10" height="30" fill="#8B4513" />
+    <rect x="5" y="-40" width="10" height="30" fill="#8B4513" />
+    <rect x="25" y="-40" width="10" height="30" fill="#8B4513" />
+  </g>
+  
+  <!-- Clouds -->
+  <ellipse cx="150" cy="100" rx="60" ry="25" fill="white" opacity="0.7" />
+  <ellipse cx="400" cy="120" rx="70" ry="20" fill="white" opacity="0.8" />
+  
+  <!-- Text -->
+  <text x="300" y="50" font-family="Arial" font-size="24" fill="white" text-anchor="middle" font-weight="bold">Bali, Indonesia</text>
+</svg>

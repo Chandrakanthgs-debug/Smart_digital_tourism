@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accommodation & Booking | Smart Tourism</title>
+  <link rel="stylesheet" href="accommodation.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Smart<span>Tourism</span></h1>
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="vr-section.html">VR Tours</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="itinerary-planner.html">Plan Trip</a></li>
+          </ul>
+
+          <div class="user-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn">Sign Up</button>
+          </div>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+  <main id="main-content">
+    <!-- Accommodation Section -->
+    <section class="accommodation-section" id="accommodation">
+      <h2 class="section-title">Accommodation & Booking</h2>
+
+      <!-- Filter Section -->
+      <div class="filter-container">
+        <div class="filter-group">
+          <label>Location:</label>
+          <select class="filter-select">
+            <option>Any Location</option>
+            <option>Paris</option>
+            <option>Bali</option>
+            <option>Tokyo</option>
+            <option>New York</option>
+            <option>Cape Town</option>
+            <option>Sydney</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Rating:</label>
+          <select class="filter-select">
+            <option>Any Rating</option>
+            <option>5 Stars</option>
+            <option>4+ Stars</option>
+            <option>3+ Stars</option>
+          </select>
+        </div>
+
+        <div class="filter-group">
+          <label>Price Range:</label>
+          <select class="filter-select">
+            <option>Any Price</option>
+            <option>Budget</option>
+            <option>Moderate</option>
+            <option>Luxury</option>
+          </select>
+        </div>
+
+        <div class="filter-group checkbox-group">
+          <label class="checkbox-label">Amenities:</label>
+          <div class="checkbox-container">
+            <div class="checkbox-wrapper"><input type="checkbox" id="wifi"><label for="wifi">Wi-Fi</label></div>
+            <div class="checkbox-wrapper"><input type="checkbox" id="pool"><label for="pool">Pool</label></div>
+            <div class="checkbox-wrapper"><input type="checkbox" id="spa"><label for="spa">Spa</label></div>
+            <div class="checkbox-wrapper"><input type="checkbox" id="gym"><label for="gym">Gym</label></div>
+            <div class="checkbox-wrapper"><input type="checkbox" id="restaurant"><label for="restaurant">Restaurant</label></div>
+            <div class="checkbox-wrapper"><input type="checkbox" id="pet"><label for="pet">Pet Friendly</label></div>
+          </div>
+        </div>
+
+        <button class="search-button">Search Hotels</button>
+      </div>
+
+      <!-- Hotel Listings -->
+      <div class="hotel-listings">
+        
+        <!-- Hotel 1 -->
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="https://via.placeholder.com/300x200/3498db/ecf0f1?text=Grand+Luxury+Hotel" alt="Grand Luxury Hotel">
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Grand Luxury Hotel</h3>
+            <div class="hotel-location"><i class="fas fa-map-marker-alt"></i> Paris</div>
+            <div class="hotel-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><span> 5.0</span>
+            </div>
+            <p class="hotel-description">Experience luxury in the heart of Paris with stunning views of the Eiffel Tower.</p>
+            <div class="hotel-amenities"><span class="amenities-title">Amenities:</span> <span class="amenity-tag">Wi-Fi</span> • <span class="amenity-tag">Pool</span> • <span class="amenity-tag">Spa</span> • <span class="amenity-tag">Gym</span> • <span class="amenity-tag">Restaurant</span></div>
+            <div class="hotel-price"><span class="price-amount">$350</span> <span class="price-night">per night</span></div>
+            <button class="book-now-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 2 -->
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="https://via.placeholder.com/300x200/2ecc71/ecf0f1?text=Tropical+Paradise+Resort" alt="Tropical Paradise Resort">
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Tropical Paradise Resort</h3>
+            <div class="hotel-location"><i class="fas fa-map-marker-alt"></i> Bali</div>
+            <div class="hotel-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span> 4.5</span>
+            </div>
+            <p class="hotel-description">Relax in our beachfront villas surrounded by lush tropical gardens.</p>
+            <div class="hotel-amenities"><span class="amenities-title">Amenities:</span> <span class="amenity-tag">Wi-Fi</span> • <span class="amenity-tag">Pool</span> • <span class="amenity-tag">Spa</span> • <span class="amenity-tag">Restaurant</span> • <span class="amenity-tag">Pet Friendly</span></div>
+            <div class="hotel-price"><span class="price-amount">$220</span> <span class="price-night">per night</span></div>
+            <button class="book-now-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 3 -->
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="https://via.placeholder.com/300x200/959595/ecf0f1?text=Urban+Boutique+Hotel" alt="Urban Boutique Hotel">
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Urban Boutique Hotel</h3>
+            <div class="hotel-location"><i class="fas fa-map-marker-alt"></i> Tokyo</div>
+            <div class="hotel-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star"></i><span> 4.0</span>
+            </div>
+            <p class="hotel-description">Modern design meets traditional Japanese aesthetics in the center of Tokyo.</p>
+            <div class="hotel-amenities"><span class="amenities-title">Amenities:</span> <span class="amenity-tag">Wi-Fi</span> • <span class="amenity-tag">Gym</span> • <span class="amenity-tag">Restaurant</span></div>
+            <div class="hotel-price"><span class="price-amount">$180</span> <span class="price-night">per night</span></div>
+            <button class="book-now-btn">Book Now</button>
+          </div>
+        </div>
+
+        <!-- Hotel 4 -->
+        <div class="hotel-card">
+          <div class="hotel-image">
+            <img src="https://via.placeholder.com/300x200/e74c3c/ecf0f1?text=Budget+Comfort+Inn" alt="Budget Comfort Inn">
+          </div>
+          <div class="hotel-info">
+            <h3 class="hotel-name">Budget Comfort Inn</h3>
+            <div class="hotel-location"><i class="fas fa-map-marker-alt"></i> New York</div>
+            <div class="hotel-rating">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i><span> 3.5</span>
+            </div>
+            <p class="hotel-description">Affordable comfort in the heart of Manhattan, close to major attractions.</p>
+            <div class="hotel-amenities"><span class="amenities-title">Amenities:</span> <span class="amenity-tag">Wi-Fi</span> • <span class="amenity-tag">Gym</span></div>
+            <div class="hotel-price"><span class="price-amount">$120</span> <span class="price-night">per night</span></div>
+            <button class="book-now-btn">Book Now</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smart Suggestion -->
+      <div class="smart-suggestion">
+        <h3>Smart Suggestion</h3>
+        <div class="suggestion-content">
+          <div class="suggestion-icon"><i class="fas fa-lightbulb"></i></div>
+          <div class="suggestion-text">
+            <p>Based on your preferences, we recommend <strong>Tropical Paradise Resort</strong> in Bali.</p>
+            <p>Perfect match for your budget and amenity preferences!</p>
+            <button class="view-suggestion-btn">View Details</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Logo & Description -->
+          <div class="footer-logo">
+            <h2>Smart<span>Tourism</span></h2>
+            <p>
+              Discover the world with AI-powered travel planning and virtual
+              experiences.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="vr-tours.html">VR Tours</a></li>
+              <li><a href="accommodation.html">Accommodation</a></li>
+              <li><a href="itinerary.html">Plan Trip</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="footer-links">
+            <h3>About</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <h3>Subscribe to Newsletter</h3>
+            <p>Get the latest travel tips and destination updates.</p>
+            <form>
+              <input type="email" placeholder="Your email" />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Smart Tourism. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+</body>
+</html>

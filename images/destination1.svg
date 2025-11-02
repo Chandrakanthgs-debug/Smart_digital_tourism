@@ -1,0 +1,60 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3498db" />
+      <stop offset="100%" stop-color="#6dd5fa" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="100%" height="100%" fill="url(#skyGradient)" />
+  
+  <!-- Eiffel Tower -->
+  <g transform="translate(300, 380) scale(1.2)">
+    <!-- Base -->
+    <path d="M-60,0 L60,0 L40,-20 L-40,-20 Z" fill="#555" />
+    
+    <!-- First level -->
+    <path d="M-40,-20 L40,-20 L30,-80 L-30,-80 Z" fill="#777" />
+    
+    <!-- Second level -->
+    <path d="M-30,-80 L30,-80 L15,-150 L-15,-150 Z" fill="#999" />
+    
+    <!-- Top -->
+    <path d="M-15,-150 L15,-150 L0,-200 Z" fill="#aaa" />
+    
+    <!-- Antenna -->
+    <line x1="0" y1="-200" x2="0" y2="-220" stroke="#ccc" stroke-width="2" />
+    <circle cx="0" cy="-225" r="5" fill="#ccc" />
+  </g>
+  
+  <!-- Buildings -->
+  <rect x="50" y="280" width="80" height="120" fill="#ddd" />
+  <rect x="60" y="300" width="15" height="25" fill="#6dd5fa" />
+  <rect x="90" y="300" width="15" height="25" fill="#6dd5fa" />
+  <rect x="60" y="340" width="15" height="25" fill="#6dd5fa" />
+  <rect x="90" y="340" width="15" height="25" fill="#6dd5fa" />
+  
+  <rect x="150" y="250" width="100" height="150" fill="#ccc" />
+  <rect x="170" y="270" width="20" height="30" fill="#6dd5fa" />
+  <rect x="210" y="270" width="20" height="30" fill="#6dd5fa" />
+  <rect x="170" y="320" width="20" height="30" fill="#6dd5fa" />
+  <rect x="210" y="320" width="20" height="30" fill="#6dd5fa" />
+  
+  <rect x="450" y="300" width="90" height="100" fill="#bbb" />
+  <rect x="460" y="320" width="15" height="25" fill="#6dd5fa" />
+  <rect x="490" y="320" width="15" height="25" fill="#6dd5fa" />
+  <rect x="460" y="360" width="15" height="25" fill="#6dd5fa" />
+  <rect x="490" y="360" width="15" height="25" fill="#6dd5fa" />
+  
+  <!-- Sun -->
+  <circle cx="500" cy="80" r="40" fill="#ffeb3b" />
+  <circle cx="500" cy="80" r="50" fill="#ffeb3b" opacity="0.3" />
+  
+  <!-- Clouds -->
+  <ellipse cx="150" cy="100" rx="60" ry="25" fill="white" opacity="0.7" />
+  <ellipse cx="400" cy="120" rx="70" ry="20" fill="white" opacity="0.8" />
+  
+  <!-- Text -->
+  <text x="300" y="50" font-family="Arial" font-size="24" fill="white" text-anchor="middle" font-weight="bold">Paris, France</text>
+</svg>

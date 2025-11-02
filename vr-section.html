@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Reality Tours | Smart Tourism</title>
+  <link rel="stylesheet" href="vr-section.css">
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Smart<span>Tourism</span></h1>
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="vr-section.html">VR Tours</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="itinerary-planner.html">Plan Trip</a></li>
+          </ul>
+
+          <div class="user-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn">Sign Up</button>
+          </div>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+  <section class="vr-section" id="vr-section">
+    <h2 class="section-title">Virtual Reality Tours</h2>
+    <p class="section-description">
+      Experience destinations before you travel with our immersive 360° virtual tours.
+    </p>
+
+    <!-- VR Viewer -->
+    <div class="vr-viewer-container">
+      <div class="vr-viewer" id="vr-viewer">
+        <div class="panorama-img">
+          <!-- Hotspots -->
+          <div class="hotspot" style="left:25%; top:45%;">
+            <div class="hotspot-pulse"></div>
+            <div class="hotspot-icon"><i class="fas fa-info-circle"></i></div>
+            <div class="hotspot-tooltip">
+              <h4>Eiffel Tower</h4>
+              <p>The iconic landmark of Paris, standing 330 meters tall.</p>
+            </div>
+          </div>
+
+          <div class="hotspot" style="left:65%; top:35%;">
+            <div class="hotspot-pulse"></div>
+            <div class="hotspot-icon"><i class="fas fa-info-circle"></i></div>
+            <div class="hotspot-tooltip">
+              <h4>Louvre Museum</h4>
+              <p>Home to thousands of works of art, including the Mona Lisa.</p>
+            </div>
+          </div>
+
+          <div class="hotspot" style="left:45%; top:60%;">
+            <div class="hotspot-pulse"></div>
+            <div class="hotspot-icon"><i class="fas fa-info-circle"></i></div>
+            <div class="hotspot-tooltip">
+              <h4>Seine River</h4>
+              <p>Take a romantic boat tour along this historic waterway.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- VR Controls -->
+      <div class="vr-controls">
+        <div class="zoom-controls">
+          <button class="zoom-btn"><i class="fas fa-plus"></i></button>
+          <button class="zoom-btn"><i class="fas fa-minus"></i></button>
+        </div>
+
+        <div class="nav-controls">
+          <button class="nav-btn nav-up"><i class="fas fa-chevron-up"></i></button>
+          <button class="nav-btn nav-left"><i class="fas fa-chevron-left"></i></button>
+          <button class="nav-btn nav-right"><i class="fas fa-chevron-right"></i></button>
+          <button class="nav-btn nav-down"><i class="fas fa-chevron-down"></i></button>
+        </div>
+
+        <button class="fullscreen-btn"><i class="fas fa-expand"></i></button>
+      </div>
+    </div>
+
+    <!-- Destination Selector and Info -->
+    <div class="vr-bottom-container">
+      <div class="destination-selector">
+        <h3>Select Destination</h3>
+        <div class="destination-list">
+          <div class="destination-item active">Paris</div>
+          <div class="destination-item">Bali</div>
+          <div class="destination-item">Tokyo</div>
+          <div class="destination-item">New York</div>
+        </div>
+      </div>
+
+      <div class="vr-info">
+        <h3>About VR Tours</h3>
+        <div class="vr-info-content">
+          <p>Our virtual reality tours allow you to explore destinations from the comfort of your home before booking your trip.</p>
+          <ul>
+            <li><i class="fas fa-check-circle"></i> Explore 360° panoramic views</li>
+            <li><i class="fas fa-check-circle"></i> Interactive hotspots with information</li>
+            <li><i class="fas fa-check-circle"></i> Compatible with VR headsets</li>
+            <li><i class="fas fa-check-circle"></i> Available for 50+ destinations</li>
+          </ul>
+          <button class="vr-cta-btn">Try VR Experience</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Features -->
+    <div class="vr-features">
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fas fa-vr-cardboard"></i></div>
+        <div class="feature-content">
+          <h4>VR Headset Compatible</h4>
+          <p>Use with Oculus, HTC Vive, or Google Cardboard</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+        <div class="feature-content">
+          <h4>Mobile Friendly</h4>
+          <p>Experience VR tours on any smartphone</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fas fa-map-marked-alt"></i></div>
+        <div class="feature-content">
+          <h4>50+ Destinations</h4>
+          <p>Explore cities, landmarks, and natural wonders</p>
+        </div>
+      </div>
+
+      <div class="feature-item">
+        <div class="feature-icon"><i class="fas fa-download"></i></div>
+        <div class="feature-content">
+          <h4>Offline Access</h4>
+          <p>Download tours for offline viewing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Logo & Description -->
+          <div class="footer-logo">
+            <h2>Smart<span>Tourism</span></h2>
+            <p>
+              Discover the world with AI-powered travel planning and virtual
+              experiences.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="vr-tours.html">VR Tours</a></li>
+              <li><a href="accommodation.html">Accommodation</a></li>
+              <li><a href="itinerary.html">Plan Trip</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="footer-links">
+            <h3>About</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <h3>Subscribe to Newsletter</h3>
+            <p>Get the latest travel tips and destination updates.</p>
+            <form>
+              <input type="email" placeholder="Your email" />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Smart Tourism. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+
+</body>
+</html>

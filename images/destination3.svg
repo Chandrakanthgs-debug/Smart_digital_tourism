@@ -1,0 +1,83 @@
+<svg width="600" height="400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3e50" />
+      <stop offset="100%" stop-color="#3498db" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Sky background -->
+  <rect width="100%" height="100%" fill="url(#skyGradient)" />
+  
+  <!-- Tokyo Tower -->
+  <g transform="translate(300, 380) scale(1)">
+    <!-- Base -->
+    <path d="M-40,0 L40,0 L30,-20 L-30,-20 Z" fill="#e74c3c" />
+    
+    <!-- First level -->
+    <path d="M-30,-20 L30,-20 L20,-120 L-20,-120 Z" fill="#e74c3c" />
+    
+    <!-- Second level -->
+    <path d="M-20,-120 L20,-120 L10,-180 L-10,-180 Z" fill="#e74c3c" />
+    
+    <!-- Top -->
+    <path d="M-10,-180 L10,-180 L0,-220 Z" fill="#e74c3c" />
+    
+    <!-- Antenna -->
+    <line x1="0" y1="-220" x2="0" y2="-240" stroke="#ccc" stroke-width="2" />
+    <circle cx="0" cy="-245" r="5" fill="#ccc" />
+  </g>
+  
+  <!-- Skyscrapers -->
+  <rect x="50" y="200" width="60" height="200" fill="#2c3e50" />
+  <rect x="55" y="210" width="10" height="15" fill="#f1c40f" />
+  <rect x="75" y="210" width="10" height="15" fill="#f1c40f" />
+  <rect x="95" y="210" width="10" height="15" fill="#f1c40f" />
+  <rect x="55" y="235" width="10" height="15" fill="#f1c40f" />
+  <rect x="75" y="235" width="10" height="15" fill="#f1c40f" />
+  <rect x="95" y="235" width="10" height="15" fill="#f1c40f" />
+  <rect x="55" y="260" width="10" height="15" fill="#f1c40f" />
+  <rect x="75" y="260" width="10" height="15" fill="#f1c40f" />
+  <rect x="95" y="260" width="10" height="15" fill="#f1c40f" />
+  
+  <rect x="130" y="150" width="80" height="250" fill="#34495e" />
+  <rect x="140" y="160" width="15" height="20" fill="#f1c40f" />
+  <rect x="165" y="160" width="15" height="20" fill="#f1c40f" />
+  <rect x="190" y="160" width="15" height="20" fill="#f1c40f" />
+  <rect x="140" y="190" width="15" height="20" fill="#f1c40f" />
+  <rect x="165" y="190" width="15" height="20" fill="#f1c40f" />
+  <rect x="190" y="190" width="15" height="20" fill="#f1c40f" />
+  
+  <rect x="400" y="180" width="70" height="220" fill="#2c3e50" />
+  <rect x="410" y="190" width="12" height="18" fill="#f1c40f" />
+  <rect x="430" y="190" width="12" height="18" fill="#f1c40f" />
+  <rect x="450" y="190" width="12" height="18" fill="#f1c40f" />
+  <rect x="410" y="218" width="12" height="18" fill="#f1c40f" />
+  <rect x="430" y="218" width="12" height="18" fill="#f1c40f" />
+  <rect x="450" y="218" width="12" height="18" fill="#f1c40f" />
+  
+  <rect x="480" y="220" width="90" height="180" fill="#34495e" />
+  <rect x="490" y="230" width="15" height="20" fill="#f1c40f" />
+  <rect x="515" y="230" width="15" height="20" fill="#f1c40f" />
+  <rect x="540" y="230" width="15" height="20" fill="#f1c40f" />
+  <rect x="490" y="260" width="15" height="20" fill="#f1c40f" />
+  <rect x="515" y="260" width="15" height="20" fill="#f1c40f" />
+  <rect x="540" y="260" width="15" height="20" fill="#f1c40f" />
+  
+  <!-- Moon -->
+  <circle cx="100" cy="80" r="30" fill="#f1c40f" />
+  <circle cx="90" cy="70" r="10" fill="#2c3e50" />
+  
+  <!-- Cherry blossom tree -->
+  <line x1="220" y1="380" x2="220" y2="320" stroke="#8B4513" stroke-width="10" />
+  <line x1="220" y1="340" x2="200" y2="310" stroke="#8B4513" stroke-width="6" />
+  <line x1="220" y1="330" x2="240" y2="300" stroke="#8B4513" stroke-width="6" />
+  <circle cx="200" cy="300" r="15" fill="#e84393" />
+  <circle cx="240" cy="290" r="15" fill="#e84393" />
+  <circle cx="220" cy="280" r="15" fill="#e84393" />
+  <circle cx="250" cy="310" r="15" fill="#e84393" />
+  <circle cx="190" cy="320" r="15" fill="#e84393" />
+  
+  <!-- Text -->
+  <text x="300" y="50" font-family="Arial" font-size="24" fill="white" text-anchor="middle" font-weight="bold">Tokyo, Japan</text>
+</svg>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Featured Destinations | Smart Tourism</title>
+  <link rel="stylesheet" href="destinations.css" />
+  <link rel="stylesheet" href="header.css">
+  <link rel="stylesheet" href="footer.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Smart<span>Tourism</span></h1>
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="vr-section.html">VR Tours</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="itinerary-planner.html">Plan Trip</a></li>
+          </ul>
+
+          <div class="user-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn">Sign Up</button>
+          </div>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+  <section id="destinations" class="destinations-section">
+    <div class="container">
+
+      <!-- Section Title -->
+      <div class="section-title">
+        <h2>Featured Destinations</h2>
+        <p>Explore our top picks for your next adventure</p>
+      </div>
+
+      <!-- Filter Section -->
+      <div class="filter-section">
+        <div class="filters">
+          <div class="filter">
+            <label>Region</label>
+            <select>
+              <option>All Regions</option>
+              <option>Europe</option>
+              <option>Asia</option>
+              <option>North America</option>
+              <option>South America</option>
+              <option>Africa</option>
+              <option>Oceania</option>
+            </select>
+          </div>
+
+          <div class="filter">
+            <label>Budget</label>
+            <select>
+              <option>All Budgets</option>
+              <option>Budget</option>
+              <option>Moderate</option>
+              <option>Premium</option>
+              <option>Luxury</option>
+            </select>
+          </div>
+
+          <div class="filter">
+            <label>Type</label>
+            <select>
+              <option>All Types</option>
+              <option>Beach</option>
+              <option>Mountain</option>
+              <option>Urban</option>
+              <option>Cultural</option>
+              <option>Adventure</option>
+              <option>Island</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="filter-buttons">
+          <button class="btn">Apply</button>
+          <button class="btn btn-outline">Reset</button>
+        </div>
+      </div>
+
+      <!-- Destinations Cards -->
+      <div class="destinations-grid">
+        <!-- Card 1 -->
+        <div class="destination-card">
+          <div class="img-container">
+            <img src="images/destination1.svg" alt="Paris, France" />
+            <div class="overlay"></div>
+          </div>
+          <div class="info">
+            <h3>Paris, France</h3>
+            <div class="location"><i class="fas fa-map-marker-alt"></i> <span>Europe</span></div>
+            <p>Experience the city of lights with its iconic landmarks and cuisine.</p>
+            <div class="price">From $1,200</div>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.8</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="destination-card">
+          <div class="img-container">
+            <img src="images/destination2.svg" alt="Bali, Indonesia" />
+            <div class="overlay"></div>
+          </div>
+          <div class="info">
+            <h3>Bali, Indonesia</h3>
+            <div class="location"><i class="fas fa-map-marker-alt"></i> <span>Asia</span></div>
+            <p>Discover tropical paradise with stunning beaches, temples, and vibrant culture.</p>
+            <div class="price">From $950</div>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>4.7</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="destination-card">
+          <div class="img-container">
+            <img src="images/destination3.svg" alt="Tokyo, Japan" />
+            <div class="overlay"></div>
+          </div>
+          <div class="info">
+            <h3>Tokyo, Japan</h3>
+            <div class="location"><i class="fas fa-map-marker-alt"></i> <span>Asia</span></div>
+            <p>Explore the perfect blend of tradition and futuristic innovation.</p>
+            <div class="price">From $1,500</div>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>4.9</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="destination-card">
+          <div class="img-container">
+            <img src="images/destination1.svg" alt="Santorini, Greece" />
+            <div class="overlay"></div>
+          </div>
+          <div class="info">
+            <h3>Santorini, Greece</h3>
+            <div class="location"><i class="fas fa-map-marker-alt"></i> <span>Europe</span></div>
+            <p>Enjoy breathtaking views of the Aegean Sea.</p>
+            <div class="price">From $1,350</div>
+            <div class="rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>4.8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Logo & Description -->
+          <div class="footer-logo">
+            <h2>Smart<span>Tourism</span></h2>
+            <p>
+              Discover the world with AI-powered travel planning and virtual
+              experiences.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="vr-tours.html">VR Tours</a></li>
+              <li><a href="accommodation.html">Accommodation</a></li>
+              <li><a href="itinerary.html">Plan Trip</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="footer-links">
+            <h3>About</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <h3>Subscribe to Newsletter</h3>
+            <p>Get the latest travel tips and destination updates.</p>
+            <form>
+              <input type="email" placeholder="Your email" />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Smart Tourism. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Tourism - Explore the World</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="header.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
+    />
+  </head>
+  <body>
+    <header id="header">
+      <div class="container">
+        <nav class="navbar">
+          <div class="logo">
+            <a href="index.html">
+              <h1>Smart<span>Tourism</span></h1>
+            </a>
+          </div>
+
+          <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="vr-section.html">VR Tours</a></li>
+            <li><a href="accommodation.html">Accommodation</a></li>
+            <li><a href="itinerary-planner.html">Plan Trip</a></li>
+          </ul>
+
+          <div class="user-actions">
+            <button class="btn btn-outline">Sign In</button>
+            <button class="btn">Sign Up</button>
+          </div>
+
+          <div class="hamburger">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="hero" class="hero-section">
+        <div class="hero-background"></div>
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+          <h1>Discover the World with Smart Tourism</h1>
+          <p>
+            Explore destinations, plan trips, and experience virtual tours with
+            AI assistance
+          </p>
+
+          <div class="search-bar">
+            <input type="text" placeholder="Where would you like to go?" />
+            <button class="btn">Search</button>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Destinations -->
+      <section id="destinations"></section>
+
+      <!-- Map Explorer -->
+      <section id="map-explorer-section"></section>
+
+      <!-- User Profile Dashboard -->
+      <section id="user-profile"></section>
+
+      <!-- Chatbot Section -->
+      <section id="chatbot-section"></section>
+
+      <!-- Gallery Section -->
+      <section id="gallery-section"></section>
+
+      <!-- Itinerary Planner -->
+      <section id="itinerary-section"></section>
+
+      <!-- VR Section -->
+      <section id="vr-section"></section>
+
+      <!-- AI Recommendation Preview -->
+      <section id="ai-recommendation"></section>
+
+      <!-- Quick Links -->
+      <section id="quick-links"></section>
+    </main>
+
+    <footer id="footer">
+      <div class="container">
+        <div class="footer-content">
+          <!-- Logo & Description -->
+          <div class="footer-logo">
+            <h2>Smart<span>Tourism</span></h2>
+            <p>
+              Discover the world with AI-powered travel planning and virtual
+              experiences.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="vr-tours.html">VR Tours</a></li>
+              <li><a href="accommodation.html">Accommodation</a></li>
+              <li><a href="itinerary.html">Plan Trip</a></li>
+            </ul>
+          </div>
+
+          <!-- About Links -->
+          <div class="footer-links">
+            <h3>About</h3>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">Blog</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="terms.html">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Newsletter -->
+          <div class="footer-newsletter">
+            <h3>Subscribe to Newsletter</h3>
+            <p>Get the latest travel tips and destination updates.</p>
+            <form>
+              <input type="email" placeholder="Your email" />
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <div class="social-icons">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 2025 Smart Tourism. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <script src="js/components/header.js"></script>
+    <script src="js/components/hero.js"></script>
+    <script src="js/components/destinations.js"></script>
+    <script src="js/components/map-explorer.js"></script>
+    <script src="js/components/accommodation.js"></script>
+    <script src="js/components/vr-section.js"></script>
+    <script src="js/components/itinerary-planner.js"></script>
+    <script src="js/components/gallery-section.js"></script>
+    <script src="js/components/chatbot-guide.js"></script>
+    <script src="js/components/ai-recommendation.js"></script>
+    <script src="js/components/quick-links.js"></script>
+    <script src="js/components/footer.js"></script>
+    <script src="js/components/user-profile.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      // Mobile menu toggle
+      const hamburger = document.querySelector(".hamburger");
+      const navMenu = document.querySelector(".nav-menu");
+
+      hamburger.addEventListener("click", () => {
+        hamburger.classList.toggle("active");
+        navMenu.classList.toggle("active");
+      });
+    </script>
+
+    <!-- Font Awesome for Social Icons -->
+    <script
+      src="https://kit.fontawesome.com/a076d05399.js"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
